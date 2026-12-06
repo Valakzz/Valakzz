@@ -46,9 +46,9 @@
 ## Habilidades 
 ![Java][java]
 ![Kotlin](https://img.shields.io/badge/Kotlin-1a1b27?style=for-the-badge&logo=kotlin&logoColor=bb9af7)
+![JavaScript](https://img.shields.io/badge/JavaScript-1a1b27?style=for-the-badge&logo=javascript&logoColor=bb9af7)
 ![HTML5](https://img.shields.io/badge/HTML5-1a1b27?style=for-the-badge&logo=html5&logoColor=7dcfff)
 ![CSS3](https://img.shields.io/badge/CSS3-1a1b27?style=for-the-badge&logo=css3&logoColor=7aa2f7)
-![JavaScript](https://img.shields.io/badge/JavaScript-1a1b27?style=for-the-badge&logo=javascript&logoColor=bb9af7)
 ![React](https://img.shields.io/badge/React-1a1b27?style=for-the-badge&logo=react&logoColor=61DAFB)
 
 ## 📊 GitHub Stats
