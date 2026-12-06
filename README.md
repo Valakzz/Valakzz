@@ -63,22 +63,12 @@
 ## 📌 Projetos em destaque e contribuições
 
 
-
-[![Repo Card](https://gh-readme-stats.vercel.app/api/pin/?username=valakzz&repo=Training-Management-System&bg_color=000000&border_color=FFFAFA&show_icons=true&icon_color=FFFAFA&title_color=FFFFFF&text_color=FFFFFF)](https://github.com/Valakzz/TrabalhoWebFinalAcademy)
-
-[![Repo Card](https://gh-readme-stats.vercel.app/api/pin/?username=valakzz&repo=Timer&bg_color=000000&border_color=FFFAFA&show_icons=true&icon_color=FFFAFA&title_color=FFFFFF&text_color=FFFFFF)](https://github.com/Valakzz/Timer)
-
-[![Repo Card](https://gh-readme-stats.vercel.app/api/pin/?username=valakzz&repo=Maleniafinalizado&bg_color=000000&border_color=FFFAFA&show_icons=true&icon_color=FFFAFA&title_color=FFFFFF&text_color=FFFFFF)](https://github.com/valakzz/Maleniafinalizado)
-
-[![Repo Card](https://gh-readme-stats.vercel.app/api/pin/?username=valakzz&repo=dio-lab-open-source&bg_color=000000&border_color=FFFAFA&show_icons=true&icon_color=FFFAFA&title_color=FFFFFF&text_color=FFFFFF)](https://github.com/valakzz/dio-lab-open-source)
-
-[![Repo Card](https://gh-readme-stats.vercel.app/api/pin/?username=valakzz&repo=leagueoflegends&bg_color=000000&border_color=FFFAFA&show_icons=true&icon_color=FFFAFA&title_color=FFFFFF&text_color=FFFFFF)](https://github.com/valakzz/leagueoflegends)
-
-[![Repo Card](https://gh-readme-stats.vercel.app/api/pin/?username=Valakzz&repo=Projeto-Anime&bg_color=000000&border_color=FFFAFA&show_icons=true&icon_color=FFFAFA&title_color=FFFFFF&text_color=FFFFFF)](https://github.com/Valakzz/Projeto-Anime)
-
-[![Repo Card](https://gh-readme-stats.vercel.app/api/pin/?username=Valakzz&repo=Projeto-buscador-Dragon-Ball-Z&bg_color=000000&border_color=FFFAFA&show_icons=true&icon_color=FFFAFA&title_color=FFFFFF&text_color=FFFFFF)](https://github.com/Valakzz/Projeto-buscador-Dragon-Ball-Z)
-
-[![Repo Card](https://gh-readme-stats.vercel.app/api/pin/?username=Valakzz&repo=react-api-cat&bg_color=000000&border_color=FFFAFA&show_icons=true&icon_color=FFFAFA&title_color=FFFFFF&text_color=FFFFFF)](https://github.com/Valakzz/react-api-cat)
+| | |
+| :---: | :---: |
+| [![Repo Card](https://gh-readme-stats.vercel.app/api/pin/?username=valakzz&repo=Training-Management-System&bg_color=000000&border_color=FFFAFA&show_icons=true&icon_color=FFFAFA&title_color=FFFFFF&text_color=FFFFFF)](https://github.com/Valakzz/TrabalhoWebFinalAcademy) | [![Repo Card](https://gh-readme-stats.vercel.app/api/pin/?username=valakzz&repo=Timer&bg_color=000000&border_color=FFFAFA&show_icons=true&icon_color=FFFAFA&title_color=FFFFFF&text_color=FFFFFF)](https://github.com/Valakzz/Timer) |
+| [![Repo Card](https://gh-readme-stats.vercel.app/api/pin/?username=valakzz&repo=Maleniafinalizado&bg_color=000000&border_color=FFFAFA&show_icons=true&icon_color=FFFAFA&title_color=FFFFFF&text_color=FFFFFF)](https://github.com/Valakzz/Maleniafinalizado) | [![Repo Card](https://gh-readme-stats.vercel.app/api/pin/?username=valakzz&repo=dio-lab-open-source&bg_color=000000&border_color=FFFAFA&show_icons=true&icon_color=FFFAFA&title_color=FFFFFF&text_color=FFFFFF)](https://github.com/Valakzz/dio-lab-open-source) |
+| [![Repo Card](https://gh-readme-stats.vercel.app/api/pin/?username=valakzz&repo=leagueoflegends&bg_color=000000&border_color=FFFAFA&show_icons=true&icon_color=FFFAFA&title_color=FFFFFF&text_color=FFFFFF)](https://github.com/Valakzz/leagueoflegends) | [![Repo Card](https://gh-readme-stats.vercel.app/api/pin/?username=Valakzz&repo=Projeto-Anime&bg_color=000000&border_color=FFFAFA&show_icons=true&icon_color=FFFAFA&title_color=FFFFFF&text_color=FFFFFF)](https://github.com/Valakzz/Projeto-Anime) |
+| [![Repo Card](https://gh-readme-stats.vercel.app/api/pin/?username=Valakzz&repo=Projeto-buscador-Dragon-Ball-Z&bg_color=000000&border_color=FFFAFA&show_icons=true&icon_color=FFFAFA&title_color=FFFFFF&text_color=FFFFFF)](https://github.com/Valakzz/Projeto-buscador-Dragon-Ball-Z) | [![Repo Card](https://gh-readme-stats.vercel.app/api/pin/?username=Valakzz&repo=react-api-cat&bg_color=000000&border_color=FFFAFA&show_icons=true&icon_color=FFFAFA&title_color=FFFFFF&text_color=FFFFFF)](https://github.com/Valakzz/react-api-cat) |
 
 
 
